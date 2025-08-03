@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* index.css or App.css */
+:root {
+  --bg: #111827;
+  --text: #ffffff;
+  --accent: #3b82f6;
+}
+
+[data-theme="light"] {
+  --bg: #f9fafb;
+  --text: #111827;
+  --accent: #6366f1;
+}
+
+[data-theme="oceanic"] {
+  --bg: #0f172a;
+  --text: #e0f2fe;
+  --accent: #38bdf8;
+}
+
+[data-theme="solarized"] {
+  --bg: #fdf6e3;
+  --text: #657b83;
+  --accent: #b58900;
+}
+
+/* Override Tailwind defaults using CSS variables */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Optional: Apply to inputs, buttons, etc. */
+input, textarea, select {
+  background-color: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--accent);
+}
+
+button {
+  background-color: var(--accent);
+  color: var(--bg);
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+@keyframes float-down {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(120vh) rotate(360deg);
+  }
+}
+

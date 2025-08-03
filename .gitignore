@@ -1,0 +1,5 @@
+# Ignore dependencies and heavy folders
+**/node_modules/
+**/.cache/
+**/dist/
+**/build/
